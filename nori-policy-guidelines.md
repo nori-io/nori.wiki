@@ -1,3 +1,0 @@
-# Nori Policy Guidelines
-
-// todo
